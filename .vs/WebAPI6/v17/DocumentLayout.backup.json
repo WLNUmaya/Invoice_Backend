@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Docyard\\InvoiceGenerator\\API\\WebAPI6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A53964E0-2895-4A99-A3D1-969C2010D766}|WebAPI6\\WebAPI6.csproj|f:\\docyard\\invoicegenerator\\api\\webapi6\\webapi6\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A53964E0-2895-4A99-A3D1-969C2010D766}|WebAPI6\\WebAPI6.csproj|solutionrelative:webapi6\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A53964E0-2895-4A99-A3D1-969C2010D766}|WebAPI6\\WebAPI6.csproj|f:\\docyard\\invoicegenerator\\api\\webapi6\\webapi6\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A53964E0-2895-4A99-A3D1-969C2010D766}|WebAPI6\\WebAPI6.csproj|solutionrelative:webapi6\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A53964E0-2895-4A99-A3D1-969C2010D766}|WebAPI6\\WebAPI6.csproj|f:\\docyard\\invoicegenerator\\api\\webapi6\\webapi6\\controllers\\invoiceitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A53964E0-2895-4A99-A3D1-969C2010D766}|WebAPI6\\WebAPI6.csproj|solutionrelative:webapi6\\controllers\\invoiceitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A53964E0-2895-4A99-A3D1-969C2010D766}|WebAPI6\\WebAPI6.csproj|f:\\docyard\\invoicegenerator\\api\\webapi6\\webapi6\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A53964E0-2895-4A99-A3D1-969C2010D766}|WebAPI6\\WebAPI6.csproj|solutionrelative:webapi6\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A53964E0-2895-4A99-A3D1-969C2010D766}|WebAPI6\\WebAPI6.csproj|f:\\docyard\\invoicegenerator\\api\\webapi6\\webapi6\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A53964E0-2895-4A99-A3D1-969C2010D766}|WebAPI6\\WebAPI6.csproj|solutionrelative:webapi6\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "F:\\Docyard\\InvoiceGenerator\\API\\WebAPI6\\WebAPI6\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebAPI6\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "F:\\Docyard\\InvoiceGenerator\\API\\WebAPI6\\WebAPI6\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebAPI6\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T21:29:52.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "F:\\Docyard\\InvoiceGenerator\\API\\WebAPI6\\WebAPI6\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "WebAPI6\\Controllers\\UserController.cs",
+              "ToolTip": "F:\\Docyard\\InvoiceGenerator\\API\\WebAPI6\\WebAPI6\\Controllers\\UserController.cs",
+              "RelativeToolTip": "WebAPI6\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T21:29:47.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InvoiceItemController.cs",
+              "DocumentMoniker": "F:\\Docyard\\InvoiceGenerator\\API\\WebAPI6\\WebAPI6\\Controllers\\InvoiceItemController.cs",
+              "RelativeDocumentMoniker": "WebAPI6\\Controllers\\InvoiceItemController.cs",
+              "ToolTip": "F:\\Docyard\\InvoiceGenerator\\API\\WebAPI6\\WebAPI6\\Controllers\\InvoiceItemController.cs",
+              "RelativeToolTip": "WebAPI6\\Controllers\\InvoiceItemController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T21:29:43.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompanyController.cs",
+              "DocumentMoniker": "F:\\Docyard\\InvoiceGenerator\\API\\WebAPI6\\WebAPI6\\Controllers\\CompanyController.cs",
+              "RelativeDocumentMoniker": "WebAPI6\\Controllers\\CompanyController.cs",
+              "ToolTip": "F:\\Docyard\\InvoiceGenerator\\API\\WebAPI6\\WebAPI6\\Controllers\\CompanyController.cs",
+              "RelativeToolTip": "WebAPI6\\Controllers\\CompanyController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T21:29:38.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "F:\\Docyard\\InvoiceGenerator\\API\\WebAPI6\\WebAPI6\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "WebAPI6\\Models\\Invoice.cs",
+              "ToolTip": "F:\\Docyard\\InvoiceGenerator\\API\\WebAPI6\\WebAPI6\\Models\\Invoice.cs",
+              "RelativeToolTip": "WebAPI6\\Models\\Invoice.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T15:36:47.042Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
